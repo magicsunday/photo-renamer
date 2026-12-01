@@ -8,6 +8,7 @@ RUN apk add --no-cache \
     'ffmpeg>=8.1.2-r0' \
     imagemagick \
     libheif-tools \
+    'libxml2>=2.13.9-r5' \
     perl \
     php85-gd \
     php85-pecl-imagick \
