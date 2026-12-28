@@ -71,7 +71,7 @@ ENTRYPOINT ["php", "/app/src/Renamer.php"]
 CMD ["--help"]
 
 # SPC builder stage
-FROM ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 AS builder
+FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09 AS builder
 COPY --from=composer-tool /usr/bin/composer /usr/bin/composer
 
 ARG USERID=1000
